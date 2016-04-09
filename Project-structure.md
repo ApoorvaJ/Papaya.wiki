@@ -13,7 +13,7 @@ The `papaya_platform.h` file contains the declarations of the platform-specific 
 ###Core
 The Core is responsible for the platform-independent application logic. This includes Papaya-specific OpenGL shaders, UI and other interaction logic.
 
-The interface between the Platform and the Core is the application-platform separation boundary. In other words, the Core remains the same regardless of which operating system you are compiling for. This separation is what makes Papaya portable across different platforms.
+The interface between the Platform and the Core is the application-platform separation boundary. In other words, the Core remains the same regardless of which operating system you are compiling for. This separation is what makes Papaya portable across different platforms. The bulk of the Core is located in the `src/papaya_core.cpp` file.
 
 The Core contains further units which are separated for readability. For instance, the code relating to the color-picker is located in the `picker.h/.cpp` files, and the logic for storing and displaying preferences is located in the `prefs.h/.cpp` files All of these sub-units are present in the `src/core` folder.
 

@@ -17,7 +17,7 @@ Note that while thinking about larger feature sets like designs for a node-based
 You can [email me](mailto:apoorva.ramesh.joshi@gmail.com) about your design ideas, or start a broader conversation by creating a [new issue](https://github.com/ApoorvaJ/Papaya/issues).
 
 ##Writing code
-This is the most immediate way you can contribute to Papaya, and you can do it in the following ways:
+Before you start writing code, you may want to get an over view about the [[project structure|project-structure]] of Papaya. Writing code is the most immediate way you can contribute to Papaya, and you can do it in the following ways:
 
 ###Fixing bugs
 I usually fix any bugs that are filed in the issues section, but if you are so inclined, you can fix a bug you find yourself and send in a pull request.

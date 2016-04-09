@@ -1,3 +1,4 @@
-Welcome to the Papaya wiki! This is a place for information about Papaya that is too large to fit in the front page readme.
+Wiki contents:
 
-Contributing to Papaya
+1. [[Contributing to Papaya|contributing-to-papaya]]
+2. [[Project structure|project-structure]]

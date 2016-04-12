@@ -26,6 +26,6 @@ I usually fix any bugs that are filed in the issues section, but if you are so i
 Small, self-contained and platform-independent features are good candidates for newer contributors to get started with. You can have a look at the [issues](https://github.com/ApoorvaJ/Papaya/issues) page for issues with the `help wanted` and `enhancement` tags for identified areas of contribution, or you can independently identify things you'd like to work on. As usual, feel free to get in touch with me via email if you'd like to discuss something.
 
 ###Adding support for a new platform
-I currently support Windows and Linux, and Lars Hamre maintains [a fork](https://github.com/chemecse/Papaya) with OS X support.
+I currently support Windows and Linux, and Lars Hamre maintains [a fork](https://github.com/chemecse/Papaya/tree/osx-dev) with OS X support.
 
 Papaya's three supported platforms are split across two repositories because I don't own a Mac machine, and because even keeping two platforms continuously up-to-date is a non-trivial task for a single individual. If you want to add support for another platform of your choice, I recommend you wait until the next big release of Papaya when we'll have a substantial feature-set working, and then sync and port it only on milestone releases.
